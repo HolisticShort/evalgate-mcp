@@ -1,0 +1,51 @@
+{
+  "name": "@holisticconsulting/evalgate-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing evalgate — read an eval suite, explain a failure, check drift, and see whether the judge was ever calibrated.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Chris Short",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HolisticShort/evalgate-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HolisticShort/evalgate-mcp/issues"
+  },
+  "homepage": "https://github.com/HolisticShort/evalgate-mcp#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "llm",
+    "evals",
+    "evaluation",
+    "claude-code",
+    "quality-gate"
+  ],
+  "bin": {
+    "evalgate-mcp": "dist/server.js"
+  },
+  "main": "./dist/server.js",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@holisticconsulting/evalgate": "github:HolisticShort/evalgate",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
